@@ -1,48 +1,6 @@
 {
-  "updated": "2026-12-16T06:39:01.090651+00:00",
+  "updated": "2026-12-16T21:49:38.669131+00:00",
   "items": [
-    {
-      "id": "grant:360642",
-      "kind": "Funding opportunity",
-      "number": "PAR-28-064",
-      "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
-      "agency": "National Institutes of Health",
-      "posted": "2026-12-15",
-      "deadline": "2029-06-27",
-      "status": "Posted",
-      "url": "https://www.grants.gov/search-results-detail/360642",
-      "description": "This Notice of Funding Opportunity (NOFO) will establish new academic Centers of Excellence in Genomic Science (CEGS) to advance innovative genome research. Each CEGS will support a multi-investigator, interdisciplinary team to develop integrated, transformative genomic approaches addressing a significant biomedical problem. Projects must address a critical challenge in genomic science, genomic medicine, or computational genomics, through a highly innovative strategy with the potential to produce a major advance. The research will involve substantial scientific risk balanced by outstanding scientific and management plans and very high potential payoff. Each CEGS will develop novel technological or computational methods for generating or analyzing comprehensive genomic data sets; address genome-scale biomedical questions; or advance the application of genomic knowledge, data, and methods to understanding biological systems or improving clinical practice. Centers must focus on research areas distinct from those of previously funded CEGS or other major collaborative initiatives. In addition to achieving ambitious scientific goals, each CEGS will strengthen and expand the genomic science workforce by providing research education, dissemination, and outreach activities that enable researchers at all career stages to apply the methods, concepts, and knowledge developed by the Center.",
-      "source": "Grants.gov",
-      "first_seen": "2026-12-16",
-      "is_new": true,
-      "score": 6,
-      "topics": [
-        "omics and genetics"
-      ],
-      "matches": [
-        "genomics"
-      ],
-      "excluded": []
-    },
-    {
-      "id": "grant:360645",
-      "kind": "Funding opportunity",
-      "number": "RFA-AT-28-001",
-      "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
-      "agency": "National Institutes of Health",
-      "posted": "2026-12-15",
-      "deadline": "2027-06-01",
-      "status": "Posted",
-      "url": "https://www.grants.gov/search-results-detail/360645",
-      "description": "Using the U24 funding mechanism, this NOFO will support interdisciplinary research networks to expand the resilience research community and accomplish high-impact scientific activities that foster an innovative, rigorous, and reproducible body of resilience research. Activities coordinated by the networks will include meetings, conferences, interdisciplinary cross-training, and research collaborations. The networks will also support innovative small-scale pilot projects to generate preliminary data in preparation for future NIH grant applications. Furthermore, the networks will engage in dissemination and outreach activities.",
-      "source": "Grants.gov",
-      "first_seen": "2026-12-16",
-      "is_new": true,
-      "score": 3,
-      "topics": [],
-      "matches": [],
-      "excluded": []
-    },
     {
       "id": "grant:358954",
       "kind": "Funding opportunity",
@@ -64,6 +22,29 @@
       "matches": [
         "genome-wide",
         "sequencing"
+      ],
+      "excluded": []
+    },
+    {
+      "id": "grant:360642",
+      "kind": "Funding opportunity",
+      "number": "PAR-28-064",
+      "title": "Centers of Excellence in Genomic Science (RM1 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "posted": "2026-12-15",
+      "deadline": "2029-06-27",
+      "status": "Posted",
+      "url": "https://www.grants.gov/search-results-detail/360642",
+      "description": "This Notice of Funding Opportunity (NOFO) will establish new academic Centers of Excellence in Genomic Science (CEGS) to advance innovative genome research. Each CEGS will support a multi-investigator, interdisciplinary team to develop integrated, transformative genomic approaches addressing a significant biomedical problem. Projects must address a critical challenge in genomic science, genomic medicine, or computational genomics, through a highly innovative strategy with the potential to produce a major advance. The research will involve substantial scientific risk balanced by outstanding scientific and management plans and very high potential payoff. Each CEGS will develop novel technological or computational methods for generating or analyzing comprehensive genomic data sets; address genome-scale biomedical questions; or advance the application of genomic knowledge, data, and methods to understanding biological systems or improving clinical practice. Centers must focus on research areas distinct from those of previously funded CEGS or other major collaborative initiatives. In addition to achieving ambitious scientific goals, each CEGS will strengthen and expand the genomic science workforce by providing research education, dissemination, and outreach activities that enable researchers at all career stages to apply the methods, concepts, and knowledge developed by the Center.",
+      "source": "Grants.gov",
+      "first_seen": "2026-12-16",
+      "is_new": false,
+      "score": 6,
+      "topics": [
+        "omics and genetics"
+      ],
+      "matches": [
+        "genomics"
       ],
       "excluded": []
     },
@@ -226,6 +207,25 @@
       "matches": [
         "maternal"
       ],
+      "excluded": []
+    },
+    {
+      "id": "grant:360645",
+      "kind": "Funding opportunity",
+      "number": "RFA-AT-28-001",
+      "title": "Interdisciplinary Research Networks to Advance Biomedical Research on Resilience and Health Optimization (U24 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "posted": "2026-12-15",
+      "deadline": "2027-06-01",
+      "status": "Posted",
+      "url": "https://www.grants.gov/search-results-detail/360645",
+      "description": "Using the U24 funding mechanism, this NOFO will support interdisciplinary research networks to expand the resilience research community and accomplish high-impact scientific activities that foster an innovative, rigorous, and reproducible body of resilience research. Activities coordinated by the networks will include meetings, conferences, interdisciplinary cross-training, and research collaborations. The networks will also support innovative small-scale pilot projects to generate preliminary data in preparation for future NIH grant applications. Furthermore, the networks will engage in dissemination and outreach activities.",
+      "source": "Grants.gov",
+      "first_seen": "2026-12-16",
+      "is_new": false,
+      "score": 3,
+      "topics": [],
+      "matches": [],
       "excluded": []
     },
     {
