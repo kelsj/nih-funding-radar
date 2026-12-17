@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:49:38.669131+00:00",
+  "updated": "2026-12-17T18:29:53.947777+00:00",
   "items": [
     {
       "id": "grant:358954",
@@ -1484,7 +1484,6 @@
     }
   ],
   "errors": [
-    "NIH Guide: HTTP Error 429: Too Many Requests",
-    "Highlighted Topics: HTTP Error 429: Too Many Requests"
+    "NIH Guide: HTTP Error 406: Not Acceptable"
   ]
 }
