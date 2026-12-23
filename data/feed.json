@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:57:28.339547+00:00",
+  "updated": "2026-12-23T19:38:06.365434+00:00",
   "items": [
     {
       "id": "grant:358954",
@@ -1413,25 +1413,6 @@
       "status": "Posted",
       "url": "https://www.grants.gov/search-results-detail/360606",
       "description": "Through this Notice of Funding Opportunity (NOFO), the National Cancer Institute (NCI) solicits applications for research on novel therapies for adult glioblastoma (GBM). The goal is to improve the treatment of adult GBM by developing novel effective agents that can cross the blood brain barrier (BBB) and testing them clinically. Successful early-stage trials of new drugs from this NOFO would transition seamlessly to later stage trials using well-established NCI clinical trial mechanisms. To implement this concept, a highly collaborative GBM Therapeutics Network (GTN) of cross-cutting teams will be established, each team capable of driving therapeutic agent(s) from pre-clinical development, through investigational new drugs (IND) studies, into pilot clinical studies in humans. Appropriate therapeutic agents include: (1) novel agents or (2) agents or combinations approved for other indications and repurposed for treatment of GBM following appropriate preclinical studies. The scope of the NOFO, from late pre-clinical through early (Phase 0/1) clinical studies, uniquely spans a gap in the GBM drug development process.",
-      "source": "Grants.gov",
-      "first_seen": "2026-09-01",
-      "is_new": false,
-      "score": 3,
-      "topics": [],
-      "matches": [],
-      "excluded": []
-    },
-    {
-      "id": "grant:363695",
-      "kind": "Funding opportunity",
-      "number": "PAR-28-060",
-      "title": "Small Instruments and Modern Equipment for Shared-use Biomedical Research Facilities and Resources (S15 Clinical Trial Not Allowed)",
-      "agency": "HHS-NIH11",
-      "posted": "2026-08-24",
-      "deadline": "",
-      "status": "Forecasted",
-      "url": "https://www.grants.gov/search-results-detail/363695",
-      "description": "",
       "source": "Grants.gov",
       "first_seen": "2026-09-01",
       "is_new": false,
