@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:26:43.709509+00:00",
+  "updated": "2026-12-31T20:36:00.981553+00:00",
   "items": [
     {
       "id": "grant:358954",
@@ -137,29 +137,6 @@
       ],
       "matches": [
         "genomics"
-      ],
-      "excluded": []
-    },
-    {
-      "id": "grant:360554",
-      "kind": "Funding opportunity",
-      "number": "PAR-27-051",
-      "title": "NIH Brain Development Cohorts (NBDC) and Population Assessment of Tobacco and Health (PATH) Study Biospecimen Access (X01 Clinical Trial Not Allowed)",
-      "agency": "National Institutes of Health",
-      "posted": "2026-09-01",
-      "deadline": "2029-04-17",
-      "status": "Posted",
-      "url": "https://www.grants.gov/search-results-detail/360554",
-      "description": "The National Institutes of Health seek to advance their mission by providing the scientific community with the opportunity to request access to biospecimens from the Adolescent Brain Cognitive Development SM (ABCD) Study, the HEALthy Brain and Child Development (HBCD) Study, and the Population Assessment of Tobacco and Health (PATH) Study to conduct research consistent with the respective study objectives that will maximize the scientific utility of these limited samples. Applications should expand the knowledge gained from these studies and advance our understanding of the multiple genetic and environmental factors, such as exposure to substances, that affect health and disease over the course of a lifetime.",
-      "source": "Grants.gov",
-      "first_seen": "2026-09-02",
-      "is_new": false,
-      "score": 4,
-      "topics": [
-        "development and disparities"
-      ],
-      "matches": [
-        "child development"
       ],
       "excluded": []
     },
@@ -1297,25 +1274,6 @@
       "description": "",
       "source": "Grants.gov",
       "first_seen": "2026-09-10",
-      "is_new": false,
-      "score": 3,
-      "topics": [],
-      "matches": [],
-      "excluded": []
-    },
-    {
-      "id": "grant:361833",
-      "kind": "Funding opportunity",
-      "number": "RFA-AI-27-014",
-      "title": "Development of Candidate Medical Countermeasures (MCMs) and Technologies Against Radiological/Nuclear or Chemical Threats (U01 Clinical Trial Not Allowed)",
-      "agency": "National Institutes of Health",
-      "posted": "2026-09-01",
-      "deadline": "2028-10-09",
-      "status": "Posted",
-      "url": "https://www.grants.gov/search-results-detail/361833",
-      "description": "The purpose of this notice of funding opportunity (NOFO) is to support research that advances understanding of the natural history of radiation or chemical exposures; develops relevant injury models; identifies and validates diagnostic tools, biomarkers, or triage technologies; and supports the development of effective medical countermeasures (MCMs) to mitigate or treat acute and/or delayed injuries resulting from radiological/nuclear or chemical public health emergencies.",
-      "source": "Grants.gov",
-      "first_seen": "2026-09-01",
       "is_new": false,
       "score": 3,
       "topics": [],
